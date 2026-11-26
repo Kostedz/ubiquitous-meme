@@ -1,0 +1,179 @@
+{
+  "attempts": [
+    {
+      "timestamp": "2026-11-23 18:28:45",
+      "userid": "4",
+      "result": "Denied"
+    },
+    {
+      "timestamp": "2026-11-23 18:28:39",
+      "userid": "1234",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 18:28:29",
+      "userid": "1337",
+      "result": "Denied"
+    },
+    {
+      "timestamp": "2026-11-23 18:28:19",
+      "userid": "1234",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 18:27:25",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 18:24:11",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 18:18:53",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 18:18:38",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 18:16:03",
+      "userid": "6767",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 18:11:54",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 18:09:54",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 18:04:43",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 17:51:21",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 17:44:51",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 17:38:21",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 17:37:36",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 17:36:38",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 17:32:26",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 17:24:49",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 17:20:37",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 17:20:18",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 17:17:49",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 17:08:14",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 16:14:13",
+      "userid": "1235",
+      "result": "Denied"
+    },
+    {
+      "timestamp": "2026-11-23 16:05:40",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 16:05:09",
+      "userid": "1337",
+      "result": "Denied"
+    },
+    {
+      "timestamp": "2026-11-23 16:03:54",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 15:17:27",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-23 15:17:08",
+      "userid": "4",
+      "result": "Denied"
+    },
+    {
+      "timestamp": "2026-11-23 15:16:48",
+      "userid": "4",
+      "result": "Denied"
+    },
+    {
+      "timestamp": "2026-11-21 18:37:53",
+      "userid": "1337",
+      "result": "Granted"
+    },
+    {
+      "timestamp": "2026-11-21 18:37:43",
+      "userid": "7",
+      "result": "Denied"
+    },
+    {
+      "timestamp": "2026-11-21 18:37:28",
+      "userid": "1234",
+      "result": "Denied"
+    },
+    {
+      "timestamp": "2026-11-21 17:42:08",
+      "userid": "1234",
+      "result": "Denied"
+    },
+    {
+      "timestamp": "2026-11-21 17:25:32",
+      "userid": "1234",
+      "result": "Granted"
+    }
+  ]
+}
